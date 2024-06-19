@@ -1,0 +1,2 @@
+
+This issue has been reported to JetBrains, status can be found here: https://youtrack.jetbrains.com/issue/IJPL-156952/JetBrains-Rider-is-adding-BOM-markers-to-UTF8-files-even-when-.editorconfig-is-configured-to-not-add-BOM-markers
